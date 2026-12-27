@@ -1,2 +1,2 @@
 def bill_sta():
-    pass
+    print("New Bil Print")
