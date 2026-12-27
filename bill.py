@@ -1,2 +1,2 @@
 def bill_sta():
-    print("New Bil ")
+    print("New Uppdate ")
